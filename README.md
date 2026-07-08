@@ -1,71 +1,71 @@
-# Nayan Kumar Developer Portfolio
+# Nayan Kumar — Portfolio
 
-Immersive React + Vite portfolio built with a cinematic HUD style, scroll-driven transitions, and optimized 3D sections.
+A dark-premium, cinematic personal site for an engineer, founder, AI builder and
+cybersecurity researcher. Built as an original, handcrafted product experience —
+not a template.
 
 ## Tech Stack
 
-- React 18 + Vite
-- Three.js via `@react-three/fiber` and `@react-three/drei`
-- GSAP + ScrollTrigger
-- Tailwind CSS v4 (via `@tailwindcss/postcss`)
-- Lenis smooth scrolling
+- **React 18 + TypeScript + Vite 8**
+- **Tailwind CSS v4** (CSS-first `@theme` tokens)
+- **Framer Motion** — reveals, magnetic CTAs, layout accordions, word masks
+- **GSAP** — reserved for heavier scroll choreography
+- **Lenis** — smooth scroll, wired through the GSAP ticker
+- **Three.js / React Three Fiber** (+ postprocessing bloom) — the hero "intelligence mesh"
+- **lucide-react** icons, self-hosted variable fonts (Sora / Inter / JetBrains Mono via `@fontsource`)
 
-## Features
+## Structure
 
-- Hero Mission Control intro with animated 3D scene
-- Section-level storytelling (About, Services, Projects, Experience, Achievements)
-- CSS Dyson Sphere tech visualization + mobile fallback grid
-- Mars-themed contact terminal with optional Formspree support
-- Global portal transitions, loading screen, Konami easter egg, custom cursor
-- Reduced motion and lower-end GPU performance fallbacks
+```
+src/
+  content/     Typed single-source-of-truth data (personal, projects, experience, …)
+  components/
+    three/     IntelligenceMesh (WebGL) + CSS fallback + error boundary
+    ui/         Primitives: MagneticButton, SplitText, Reveal, Counter, Marquee,
+                Cursor, ScrollProgress, DeviceFrame, ProjectVisual
+    layout/     Navbar, Footer, LoadingScreen
+    sections/   Hero, TrustStrip, About, Expertise, Projects, Ctf, Experience,
+                TechConstellation, GitHub, Research, Contact
+  providers/   ThemeProvider (dark/light), SmoothScrollProvider (Lenis + GSAP)
+  hooks/       useMediaQuery, useMagnetic, useScrollSpy
+  lib/         cn (clsx + tailwind-merge), motion variants
+```
+
+### Swapping in real project screenshots
+
+Each project's visual is a coded, product-accurate mockup inside a device frame.
+To drop in a real screenshot with **no layout/animation changes**, pass a
+`screenshot` URL to `<ProjectVisual>` (see `components/ui/ProjectVisual.tsx`) — the
+image fills the exact same frame the mockup used.
 
 ## Local Development
 
-1. Install dependencies:
-
 ```bash
 npm install
-```
-
-2. Start development server:
-
-```bash
-npm run dev
-```
-
-3. Build production bundle:
-
-```bash
-npm run build
-```
-
-4. Preview production build:
-
-```bash
-npm run preview
+npm run dev        # dev server on :5173
+npm run build      # typecheck + production bundle
+npm run preview    # preview the built output
+npm run typecheck  # tsc --noEmit
 ```
 
 ## Environment Variables
 
-Create `.env` as needed:
-
 ```bash
-VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
+VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id   # optional
 ```
 
-When `VITE_FORMSPREE_ENDPOINT` is not set, contact submission falls back to `mailto:`.
+Contact currently uses a `mailto:` CTA; the Formspree endpoint is reserved for a
+future inline form.
 
 ## Deployment (Vercel)
 
-- Project includes `vercel.json` with Vite build/output settings and SPA rewrite.
-- Connect repository in Vercel and deploy with defaults:
-	- Build Command: `npm run build`
-	- Output Directory: `dist`
+`vercel.json` sets the Vite framework, `npm run build`, and `dist` output.
+Deploys to **nayanvjha.dev**.
 
-## Post-Deployment Checklist
+## Notes
 
-- Confirm contact form submission path (`Formspree` or mailto fallback)
-- Validate Open Graph preview using `/og-image.svg`
-- Run Lighthouse on deployed URL
-- Verify responsive behavior at key breakpoints
-
+- Fully responsive; graceful fallbacks for mobile, low-end GPUs and
+  `prefers-reduced-motion` (WebGL → static aurora; motion respected via
+  `MotionConfig reducedMotion="user"`).
+- GitHub section fetches live repos/contributions client-side with a curated
+  fallback on rate-limit.
