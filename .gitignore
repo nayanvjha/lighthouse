@@ -23,3 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
+
+# Local agent / editor state
+.claude/
+.vscode/
+.idea/
+.DS_Store
