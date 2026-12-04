@@ -57,16 +57,16 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 3. Ransomware detection project: repo, report or paper, if it should appear.
 4. Google Flow videos FLOW-01 to FLOW-05 (see `GOOGLE-FLOW-ASSET-BRIEF.md`).
 
-## 6. Testing results (4 Dec 2026, final pass on the shipped commit)
+## 6. Testing results (4 Dec 2026)
 
 - `tsc --noEmit`: pass. `next build`: pass, 30 routes static.
 - Playwright sweep, production server, 14 routes at 360, 375, 390, 430, 768, 1024, 1440 and 1920px (112 page renders), scrolling each page with motion on: no horizontal overflow, no broken images, no console errors, every reveal element shown. The deliberate 404 route returns status 404.
 - Reduced motion: no reveal element is hidden.
-- Phone menu at 375px: opens as a dialog, Escape closes it and returns focus to the Menu button, following a link closes it and navigates.
-- Visual check by screenshot: home at 1280x800, 1024 and 1920; Writing at 768; Experience at 1024; home and Rapidry case study at 375; Tatva case study at 1440; the live apex at 1280 and 390.
+- Phone menu: at 375px locally, Escape closes it and returns focus to the Menu button. On the live domain at 390px, the sheet is hidden before opening, visible when open, and hidden again after following a link.
+- Visual check by screenshot of the shipped build: About, Work and Contact at 1024; Writing at 768; Experience at 1024; home at 1024 and 1920 (full page, structure only at that scale); the live home first screen at 1280x800 and 390. Earlier in the day, before the final copy edits: home and Rapidry case study at 375, Tatva case study at 1440.
 - Per-page share metadata: every page has its own og:title, og:url, twitter:title and share image (checked with curl locally and on the live domain).
 - Hallmark sloplint (static): 0 FAIL, 0 WARN. Rule 58 (lede length on three inner pages) dismissed on the record.
-- Lighthouse, local production server, mobile simulation: home 96 performance and 100 for accessibility, best practices and SEO; Tatva case study 94/100/100/100; SPECTRA 93/100/100/100. CLS 0. LCP about 2.6 to 2.7s in the simulated mobile profile.
+- Lighthouse, local production server, mobile simulation, run before the final copy and metadata edits: home 96 performance and 100 for accessibility, best practices and SEO; Tatva case study 94/100/100/100; SPECTRA 93/100/100/100. CLS 0. LCP about 2.6 to 2.7s in the simulated mobile profile.
 - Contrast: muted text 6.0:1 on paper, 5.6:1 on the quiet panel; faint text 5.1:1 on ink; accent behind ink text 13.8:1.
 - Not run: Lighthouse against the live domain, and a check on a real phone.
 
@@ -92,7 +92,7 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 | Is it fast? | Static pages, no animation or 3D libraries; Lighthouse 93 to 96 on mobile simulation. |
 | Does it work on phones? | Yes, swept at 360 to 430px; menu is keyboard and touch usable. |
 | Is it shareable? | Per-page titles, descriptions and share images. |
-| What is weaker than the references? | No moving imagery yet (Flow slots empty), and the writing links go to the LinkedIn feed rather than each post. |
+| What is weaker than the references? | No moving imagery yet (Flow slots empty), and the writing notes are not linked post by post; one link opens all LinkedIn posts. |
 
 ## 9. Progress log
 
