@@ -57,20 +57,44 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 3. Ransomware detection project: repo, report or paper, if it should appear.
 4. Google Flow videos FLOW-01 to FLOW-05 (see `GOOGLE-FLOW-ASSET-BRIEF.md`).
 
-## 6. Testing results (4 Dec 2026)
+## 6. Testing results (4 Dec 2026, final pass on the shipped commit)
 
 - `tsc --noEmit`: pass. `next build`: pass, 30 routes static.
-- Playwright sweep, production server, 14 routes at 360, 375, 390, 430, 768, 1024, 1440 and 1920px (112 page renders): no horizontal overflow, no broken images, no console errors. The deliberate 404 route returns status 404.
-- Visual check by screenshot: home at 1280x800 (hero headline, sentence and primary action above the fold), full home and Rapidry case study at 375px, Tatva case study at 1440px. Contact heading too narrow at 375px: fixed.
-- Hallmark sloplint (static): 0 FAIL, 0 REFLEX. One rule (58, lede length on inner pages) dismissed on the record.
+- Playwright sweep, production server, 14 routes at 360, 375, 390, 430, 768, 1024, 1440 and 1920px (112 page renders), scrolling each page with motion on: no horizontal overflow, no broken images, no console errors, every reveal element shown. The deliberate 404 route returns status 404.
+- Reduced motion: no reveal element is hidden.
+- Phone menu at 375px: opens as a dialog, Escape closes it and returns focus to the Menu button, following a link closes it and navigates.
+- Visual check by screenshot: home at 1280x800, 1024 and 1920; Writing at 768; Experience at 1024; home and Rapidry case study at 375; Tatva case study at 1440; the live apex at 1280 and 390.
+- Per-page share metadata: every page has its own og:title, og:url, twitter:title and share image (checked with curl locally and on the live domain).
+- Hallmark sloplint (static): 0 FAIL, 0 WARN. Rule 58 (lede length on three inner pages) dismissed on the record.
+- Lighthouse, local production server, mobile simulation: home 96 performance and 100 for accessibility, best practices and SEO; Tatva case study 94/100/100/100; SPECTRA 93/100/100/100. CLS 0. LCP about 2.6 to 2.7s in the simulated mobile profile.
 - Contrast: muted text 6.0:1 on paper, 5.6:1 on the quiet panel; faint text 5.1:1 on ink; accent behind ink text 13.8:1.
-- Not yet run: Lighthouse on the deployed URL (see section 7).
+- Not run: Lighthouse against the live domain, and a check on a real phone.
 
 ## 7. Deployment status
 
-- Vercel project: `my_portfolio` (serves nayanvjha.dev). Rollback target: the current production deployment `myportfolio-gf9tvcg7f-jhavatsak217-6627s-projects.vercel.app`.
-- Project setting to change for the new stack: framework preset Vite with output `dist`. `vercel.json` now sets the framework to Next.js.
+- Live on nayanvjha.dev since 4 Dec 2026, deployment `myportfolio-qg8l0dacp`, built from `main` at commit b3e9669.
+- Verified on the apex with curl: all routes 200, unknown route 404, `/resume` redirects to the PDF, `/projects` redirects to `/work`, sitemap lists 13 URLs, robots served, security headers present, resume PDF byte-identical to the repository file (SHA-256 match).
+- Rollback target: `myportfolio-gf9tvcg7f` (the previous Vite site). `vercel promote` or the dashboard's Instant Rollback restores it.
+- The project's dashboard preset is still Vite with output `dist`; `vercel.json` overrides it, so builds work. Switching the preset to Next.js in the dashboard is tidier but optional.
+- Pushing to `main` did not start a deployment by itself, so the Git integration may be off. Deploy with `vercel deploy --prod` from `main`.
+- Known and older than this work: www.nayanvjha.dev shows a Vercel login page.
 
-## 8. Progress log
+## 8. Quality check against the references
 
-- 4 Dec 2026: research, facts ledger, design docs, full build, responsive sweep, Flow brief.
+| Question | Answer |
+|---|---|
+| Does the first screen say who he is and what he does? | Yes: name, statement, roles and one primary action at 1280x800. |
+| Is every claim sourced? | Yes, see section 2. No metrics without a source. |
+| Do the ventures show real product? | Yes, real screenshots for Tatva and Rapidry. Agent and admin screens are still missing. |
+| Can a visitor reach a case study in one click? | Yes, from the home ventures chapters and the nav. |
+| Is the type distinctive? | One serif display and one sans text face, with one big scale jump. |
+| Is motion restrained and optional? | One reveal, nav hide, page fade; all off under reduced motion. |
+| Is it fast? | Static pages, no animation or 3D libraries; Lighthouse 93 to 96 on mobile simulation. |
+| Does it work on phones? | Yes, swept at 360 to 430px; menu is keyboard and touch usable. |
+| Is it shareable? | Per-page titles, descriptions and share images. |
+| What is weaker than the references? | No moving imagery yet (Flow slots empty), and the writing links go to the LinkedIn feed rather than each post. |
+
+## 9. Progress log
+
+- 4 Dec 2026: research, content sources, design docs, full build, responsive sweep, Flow brief.
+- 4 Dec 2026: per-page share metadata, Writing rows made plain text with one LinkedIn link, final sweep, merged to `main` and deployed to production.
