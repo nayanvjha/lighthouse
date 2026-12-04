@@ -72,7 +72,7 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 
 ## 7. Deployment status
 
-- Live on nayanvjha.dev since 4 Dec 2026, deployment `myportfolio-qg8l0dacp`, built from `main` at commit b3e9669.
+- Live on nayanvjha.dev since 4 Dec 2026. Current deployment `myportfolio-1t1kt7l64`, built from the latest `main`.
 - Verified on the apex with curl: all routes 200, unknown route 404, `/resume` redirects to the PDF, `/projects` redirects to `/work`, sitemap lists 13 URLs, robots served, security headers present, resume PDF byte-identical to the repository file (SHA-256 match).
 - Rollback target: `myportfolio-gf9tvcg7f` (the previous Vite site). `vercel promote` or the dashboard's Instant Rollback restores it.
 - The project's dashboard preset is still Vite with output `dist`; `vercel.json` overrides it, so builds work. Switching the preset to Next.js in the dashboard is tidier but optional.
