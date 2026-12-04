@@ -21,8 +21,8 @@ export const site = {
   education: {
     school: 'National Forensic Sciences University',
     short: 'NFSU',
-    degree: 'B.Tech, Computer Science and Engineering (Cybersecurity)',
-    years: '2023 to 2027',
+    degree: 'Integrated B.Tech and M.Tech, Computer Science and Engineering (Cybersecurity)',
+    years: '2023 to 2028',
   },
 } as const
 

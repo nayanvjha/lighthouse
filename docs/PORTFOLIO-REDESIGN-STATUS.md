@@ -52,7 +52,7 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 
 ## 5. Missing assets (needed from Nayan)
 
-1. Updated resume PDF that includes Tatva Environment and matches the dates on the site.
+1. Done 4 Dec 2026: the resume PDF was replaced with the rebuilt master resume (Tatva Environment included, dates and degree matching the site). Project results that cited figures the new resume dropped were replaced with results the repositories support.
 2. Done 4 Dec 2026: the Rapidry agent app (home, onboarding) and admin dashboard (orders, analytics) are recreated from Nayan's screenshots with sample names, numbers and addresses, and captioned as sample data. Sources are in `design/rapidry-screens/` (HTML and CSS); regenerate with `cdt-python design/rapidry-screens/render.py <out-dir>`, then convert to WebP into `public/work/rapidry/`.
 3. Ransomware detection project: repo, report or paper, if it should appear.
 4. Google Flow videos FLOW-01 to FLOW-05 (see `GOOGLE-FLOW-ASSET-BRIEF.md`).

@@ -95,7 +95,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
                     </li>
                   ))}
                 </ul>
-                <p className="small muted">Figures come from the project&rsquo;s own testing as recorded on Nayan&rsquo;s resume and in its repository. They are not independent audits.</p>
+                <p className="small muted">Results are taken from the project&rsquo;s public repository and Nayan&rsquo;s resume. They are not independent audits.</p>
               </>
             ),
           },

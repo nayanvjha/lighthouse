@@ -140,8 +140,8 @@ export const projects: Project[] = [
       'Detect by behaviour rather than signatures, so unknown tools are still caught.',
     ],
     results: [
-      { text: 'More than 10,000 adversarial events captured during testing', source: 'Resume' },
-      { text: 'Clustering accuracy of 87% and a false positive rate of 2% for anomaly detection', source: 'Resume' },
+      { text: 'Won the National Techathon run by MeitY Startup Hub with IIM Calcutta Innovation Park, as team MAYASEC', source: 'Resume and LinkedIn' },
+      { text: 'Working decoy login, attacker session clustering and local LLM summaries in the public repository', source: 'Project repository' },
     ],
     stack: ['Python', 'Flask', 'SQLite', 'scikit-learn', 'LLM analysis'],
     repo: 'https://github.com/nayanvjha/Mayasec-3.15',
@@ -167,9 +167,8 @@ export const projects: Project[] = [
       'Generate a cryptographic bill of materials (CBOM) so the findings feed existing tooling.',
     ],
     results: [
-      { text: '204 live banking subdomains scanned in one assessment', source: 'Resume' },
-      { text: 'Rs 19.2 crore of quantum exposure estimated by the risk engine', source: 'Resume' },
-      { text: 'Report generation reduced from days to under 60 seconds', source: 'Resume' },
+      { text: 'A working scan from subdomain discovery to a rupee exposure estimate on a Mosca timeline', source: 'Project repository' },
+      { text: 'Executive and technical PDF reports generated through the FastAPI service', source: 'Project repository' },
     ],
     stack: ['Python', 'FastAPI', 'React', 'ReportLab', 'SQLite'],
     repo: 'https://github.com/nayanvjha/SPECTRA-QUANTUM-CRYPTO',
