@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { pageMeta } from '@/lib/meta'
-import { ventures } from '@/content/work'
+import { rapidryAdminShots, rapidryAgentShots, ventures } from '@/content/work'
 import { CaseStudy, CsHeader, Diagram, Gallery } from '@/components/CaseStudy'
 import { FlowMedia } from '@/components/FlowMedia'
 import { flow } from '@/content/flow'
@@ -129,10 +129,7 @@ export default function Rapidry() {
                   Delivery agents run pickups and drops from their own app. They scan QR labels to move an order forward,
                   and the backend allows only the state changes their role is permitted to make.
                 </p>
-                <div className="gallery" aria-label="Agent app screenshots, to be added">
-                  <div className="slot">Agent app screenshot, with dummy data, to be added</div>
-                  <div className="slot">Agent app screenshot, with dummy data, to be added</div>
-                </div>
+                <Gallery shots={rapidryAgentShots} variant="pair" sizes="(max-width: 960px) 45vw, 22vw" />
               </>
             ),
           },
@@ -146,9 +143,7 @@ export default function Rapidry() {
                   an agent should never have, such as force-closing an order. Those overrides are deliberate, documented
                   and enforced on the server rather than only hidden in the interface.
                 </p>
-                <div className="slot" style={{ aspectRatio: '16 / 9', marginTop: 'var(--space-6)' }}>
-                  Admin dashboard screenshot, with dummy data, to be added
-                </div>
+                <Gallery shots={rapidryAdminShots} variant="wide" sizes="(max-width: 960px) 92vw, 60vw" />
               </>
             ),
           },

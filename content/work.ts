@@ -38,6 +38,17 @@ const rapidryShots: Shot[] = [
   { src: '/work/rapidry/04.webp', alt: 'Rapidry customer app store image: payment options', w: 860, h: 1861, caption: 'Payment.' },
 ]
 
+// Recreations of the agent app and admin dashboard with sample data: no real customers, figures or traffic.
+export const rapidryAgentShots: Shot[] = [
+  { src: '/work/rapidry/agent-home.webp', alt: 'Rapidry agent app home: today\'s tasks, the active pickup with Navigate and Details, and the next pickups and drops', w: 780, h: 1688, caption: 'Agent home. The active pickup and what comes next. Sample data.' },
+  { src: '/work/rapidry/agent-welcome.webp', alt: 'Rapidry agent app welcome screen with guides on how it works, earnings, cities served and a sample task', w: 780, h: 1688, caption: 'Agent onboarding. Sample data.' },
+]
+
+export const rapidryAdminShots: Shot[] = [
+  { src: '/work/rapidry/admin-orders.webp', alt: 'Rapidry admin orders list with an order detail panel showing the delivery map, order progress, service groups and WhatsApp message actions', w: 1800, h: 1125, caption: 'Orders. Each order opens with its map, progress, service groups and customer messages. Sample data.' },
+  { src: '/work/rapidry/admin-analytics.webp', alt: 'Rapidry admin marketing dashboard with visitors, sessions, conversion rate, visitors per day, traffic sources and top services', w: 1800, h: 1125, caption: 'Marketing and analytics. Sample data, not Rapidry\'s real traffic.' },
+]
+
 export const ventures: Venture[] = [
   {
     slug: 'tatva',

@@ -53,7 +53,7 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 ## 5. Missing assets (needed from Nayan)
 
 1. Updated resume PDF that includes Tatva Environment and matches the dates on the site.
-2. Rapidry agent app and admin dashboard screenshots with dummy data (only customer app store images are public).
+2. Done 4 Dec 2026: the Rapidry agent app (home, onboarding) and admin dashboard (orders, analytics) are recreated from Nayan's screenshots with sample names, numbers and addresses, and captioned as sample data. Sources are in `design/rapidry-screens/` (HTML and CSS); regenerate with `cdt-python design/rapidry-screens/render.py <out-dir>`, then convert to WebP into `public/work/rapidry/`.
 3. Ransomware detection project: repo, report or paper, if it should appear.
 4. Google Flow videos FLOW-01 to FLOW-05 (see `GOOGLE-FLOW-ASSET-BRIEF.md`).
 
@@ -85,7 +85,7 @@ Removed: Vite, Tailwind, Framer Motion, GSAP, Lenis, Three.js, React Three Fiber
 |---|---|
 | Does the first screen say who he is and what he does? | Yes: name, statement, roles and one primary action at 1280x800. |
 | Is every claim sourced? | Yes, see section 2. No metrics without a source. |
-| Do the ventures show real product? | Yes, real screenshots for Tatva and Rapidry. Agent and admin screens are still missing. |
+| Do the ventures show real product? | Yes. Tatva and the Rapidry customer app use real screenshots; the Rapidry agent and admin screens are recreations with sample data, labelled as such. |
 | Can a visitor reach a case study in one click? | Yes, from the home ventures chapters and the nav. |
 | Is the type distinctive? | One serif display and one sans text face, with one big scale jump. |
 | Is motion restrained and optional? | One reveal, nav hide, page fade; all off under reduced motion. |

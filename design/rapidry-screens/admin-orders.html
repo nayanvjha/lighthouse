@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="screens.css"></head><body>
+<div class="admin"><aside class="side"><div class="brand"><b>RAPIDRY</b><span>Admin portal</span></div>
+<h6>MAIN</h6><nav class="nav"><a><i data-i="grid"></i>Dashboard</a><a class="on"><i data-i="clip"></i>Orders<span class="badge">12</span></a><a><i data-i="bolt"></i>Express</a><a><i data-i="pin"></i>Live map</a><a><i data-i="users"></i>Agents</a><a><i data-i="building"></i>Partners</a><a><i data-i="shield"></i>KYC approval</a></nav>
+<h6 style="margin-top:16px">MANAGE</h6><nav class="nav"><a><i data-i="user"></i>Customers</a><a><i data-i="tag"></i>Service pricing</a><a><i data-i="building"></i>Service centres</a><a><i data-i="map"></i>Delivery zones</a><a class=""><i data-i="chart"></i>Marketing</a></nav>
+<div class="me"><span class="av">AD</span><div><b>Operations admin</b><span>Owner</span></div><i data-i="logout" style="margin-left:auto;color:#9fb4ae"></i></div></aside>
+<div class="main"><header class="head"><h1>Orders</h1><span class="sub">Manage all customer orders</span><div class="r"><span class="ib"><i data-i="sound"></i></span><span class="ib"><i data-i="moon"></i></span><span class="ib"><i data-i="bell"></i><span class="dot"></span></span><span class="av">AD</span></div></header>
+<div class="body">
+  <div class="toolbar"><span class="field" style="width:300px"><i data-i="search"></i>Search by order ID, customer</span><span class="field">All statuses<i data-i="down"></i></span><span class="field">Reschedule pending</span><span class="field"><i data-i="cal"></i>Last 7 days</span><span class="seg2" style="margin-left:auto"><span class="on"><i data-i="list"></i>List</span><span><i data-i="cal"></i>Calendar</span><span><i data-i="pin"></i>Map</span></span></div>
+  <table><thead><tr><th style="width:36px"></th><th>#</th><th>ORDER</th><th>CUSTOMER</th><th>ADDRESS</th><th>SLOT</th><th>STATUS</th><th>TOTAL</th></tr></thead><tbody>
+  <tr class="sel"><td><input type=checkbox></td><td style="color:var(--ink-3)">1</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1379"></canvas><span class="idc"><b>RD-1379</b></span></div></td><td><div class="cust"><span class="av">AM</span><div>Aarav Mehta<small>98XXXXX214</small></div></div></td><td style="color:var(--ink-2)">Tower 4, 1102, Sector 57</td><td>9:00 to 10:00</td><td><span class="st rec">Received</span></td><td class="money"><b>₹2,077</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">2</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1378"></canvas><span class="idc"><b>RD-1378</b></span></div></td><td><div class="cust"><span class="av">PS</span><div>Priya Sharma<small>99XXXXX031</small></div></div></td><td style="color:var(--ink-2)">B-301, Sector 54</td><td>18:00 to 19:00</td><td><span class="st proc">Processing</span></td><td class="money"><b>₹632</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">3</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1377"></canvas><span class="idc"><b>RD-1377</b></span></div></td><td><div class="cust"><span class="av">KM</span><div>Kabir Malhotra<small>97XXXXX680</small></div></div></td><td style="color:var(--ink-2)">Villa 12, DLF Phase 2</td><td>9:00 to 10:00</td><td><span class="st out">Out for delivery</span></td><td class="money"><b>₹418</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">4</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1376"></canvas><span class="idc"><b>RD-1376</b></span></div></td><td><div class="cust"><span class="av">AI</span><div>Ananya Iyer<small>88XXXXX102</small></div></div></td><td style="color:var(--ink-2)">Flat 405, Sohna Road</td><td>11:00 to 12:00</td><td><span class="st pick">Picked up</span></td><td class="money"><b>₹297</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">5</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1375"></canvas><span class="idc"><b>RD-1375</b></span></div></td><td><div class="cust"><span class="av">RV</span><div>Rohan Verma<small>91XXXXX787</small></div></div></td><td style="color:var(--ink-2)">C-702, Golf Course Road</td><td>9:00 to 10:00</td><td><span class="st del">Delivered</span></td><td class="money"><b>₹578</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">6</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1374"></canvas><span class="idc"><b>RD-1374</b></span></div></td><td><div class="cust"><span class="av">NG</span><div>Neha Gupta<small>83XXXXX455</small></div></div></td><td style="color:var(--ink-2)">H-14, Sushant Lok 1</td><td>12:00 to 13:00</td><td><span class="st del">Delivered</span></td><td class="money"><b>₹594</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">7</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1373"></canvas><span class="idc"><b>RD-1373</b></span></div></td><td><div class="cust"><span class="av">VS</span><div>Vikram Singh<small>70XXXXX319</small></div></div></td><td style="color:var(--ink-2)">Tower 2, 803, Sector 65</td><td>16:00 to 17:00</td><td><span class="st proc">Processing</span></td><td class="money"><b>₹1,240</b></td></tr>
+  <tr><td><input type=checkbox></td><td style="color:var(--ink-3)">8</td><td><div class="cust"><canvas class="qr" width="60" height="60" data-qr="1372"></canvas><span class="idc"><b>RD-1372</b></span></div></td><td><div class="cust"><span class="av">ED</span><div>Esha Dutta<small>96XXXXX562</small></div></div></td><td style="color:var(--ink-2)">G-8/20, DLF Phase 1</td><td>12:00 to 13:00</td><td><span class="st del">Delivered</span></td><td class="money"><b>₹428</b></td></tr>
+  </tbody></table>
+</div></div>
+<div class="scrim"></div>
+<aside class="drawer">
+  <div class="dh"><div><h3>Order details</h3><div class="id">RD-1379 <span class="st rec">Received</span></div><div class="acts"><span class="sbtn"><i data-i="print"></i>Print</span><span class="sbtn"><i data-i="tag"></i>Labels</span><span class="sbtn gold"><i data-i="edit"></i>Edit order</span></div></div>
+  <div class="qrbig"><canvas width="168" height="168" style="width:84px;height:84px" data-qr="RD-1379"></canvas><div>Scan to open</div></div><i data-i="x"></i></div>
+  <div class="db">
+    <div class="map">
+      <svg viewBox="0 0 472 170" preserveAspectRatio="xMidYMid slice">
+        <rect width="472" height="170" fill="#ede8dc"/>
+        <rect x="18" y="14" width="96" height="58" rx="4" fill="#e2dccd"/><rect x="134" y="14" width="120" height="58" rx="4" fill="#e2dccd"/><rect x="274" y="14" width="80" height="58" rx="4" fill="#dde6d3"/><rect x="374" y="14" width="86" height="58" rx="4" fill="#e2dccd"/>
+        <rect x="18" y="96" width="96" height="62" rx="4" fill="#dde6d3"/><rect x="134" y="96" width="120" height="62" rx="4" fill="#e2dccd"/><rect x="274" y="96" width="80" height="62" rx="4" fill="#e2dccd"/><rect x="374" y="96" width="86" height="62" rx="4" fill="#e2dccd"/>
+        <path d="M0 84h472M124 0v170M264 0v170M364 0v170" stroke="#fff" stroke-width="12"/>
+        <path d="M0 84h472" stroke="#f3d98f" stroke-width="12"/>
+        <path d="M440 150 C 380 130, 330 110, 300 84 S 230 64, 200 54" fill="none" stroke="#1f6f62" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="440" cy="150" r="7" fill="#fff" stroke="#1f6f62" stroke-width="3"/>
+        <path d="M200 28c-9 0-15 6.5-15 14.5 0 10 15 21.5 15 21.5s15-11.5 15-21.5C215 34.5 209 28 200 28Z" fill="#c4453c"/><circle cx="200" cy="42" r="5" fill="#fff"/>
+      </svg>
+      <div class="lbl"><b>Tower 4, Flat 1102</b><span>Sector 57, Gurugram. Agent 2.1 km away</span></div>
+      <span class="open"><i data-i="ext"></i>Open in Google Maps</span>
+    </div>
+    <div class="card"><div class="ch"><b>Progress</b><span style="font-size:12.5px;color:var(--ink-3)">Agent: Ravi Prasad</span></div>
+      <div class="timeline"><div class="done"><i></i>Placed</div><div class="done"><i></i>Picked up</div><div class="now"><i></i>Received</div><div><i></i>Processing</div><div><i></i>Delivered</div></div></div>
+    <div class="card"><div class="ch"><b>Service groups</b><span class="sbtn" style="height:30px">Print group labels</span></div>
+      <div class="svc"><span class="code">WI-001</span><div class="n"><b>Wash and iron</b><span>7.3 kg by weight, 45 items</span></div><div class="r"><span class="st rec">Received</span><span class="mini gold">Advance</span><span class="mini line">Flag</span></div></div>
+      <div class="svc"><span class="code">DC-002</span><div class="n"><b>Dry cleaning</b><span>2 kurtas, 2 three-piece suits</span></div><div class="r"><span class="st rec">Received</span><span class="mini gold">Advance</span><span class="mini line">Flag</span></div></div>
+    </div>
+    <div class="card"><div class="ch"><b>WhatsApp messages</b><span style="font-size:12.5px;color:var(--ink-3)">RD-1379</span></div>
+      <div class="wa"><span><i data-i="send"></i>Payment reminder</span><span><i data-i="send"></i>Pickup delay</span><span><i data-i="send"></i>Delivery delay</span></div></div>
+  </div>
+</aside>
+</div><script src="icons.js"></script></body></html>

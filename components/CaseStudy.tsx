@@ -39,9 +39,9 @@ export function CaseStudy({ sections }: { sections: CsSection[] }) {
   )
 }
 
-export function Gallery({ shots, sizes = '(max-width: 960px) 45vw, 15vw' }: { shots: Shot[]; sizes?: string }) {
+export function Gallery({ shots, sizes = '(max-width: 960px) 45vw, 15vw', variant }: { shots: Shot[]; sizes?: string; variant?: 'pair' | 'wide' }) {
   return (
-    <div className="gallery">
+    <div className={variant ? `gallery gallery--${variant}` : 'gallery'}>
       {shots.map((s) => (
         <figure key={s.src}>
           <Image src={s.src} alt={s.alt} width={s.w} height={s.h} sizes={sizes} />
