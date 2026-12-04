@@ -1,71 +1,31 @@
-# Nayan Kumar — Portfolio
+# nayanvjha.dev
 
-A dark-premium, cinematic personal site for an engineer, founder, AI builder and
-cybersecurity researcher. Built as an original, handcrafted product experience —
-not a template.
+Personal site of Nayan Kumar: co-founder and CTO at Tatva Environment, CTO at Rapidry.
 
-## Tech Stack
+Next.js (App Router, fully static), React, TypeScript, plain CSS with design tokens. No UI or animation libraries.
 
-- **React 18 + TypeScript + Vite 8**
-- **Tailwind CSS v4** (CSS-first `@theme` tokens)
-- **Framer Motion** — reveals, magnetic CTAs, layout accordions, word masks
-- **GSAP** — reserved for heavier scroll choreography
-- **Lenis** — smooth scroll, wired through the GSAP ticker
-- **Three.js / React Three Fiber** (+ postprocessing bloom) — the hero "intelligence mesh"
-- **lucide-react** icons, self-hosted variable fonts (Sora / Inter / JetBrains Mono via `@fontsource`)
-
-## Structure
-
-```
-src/
-  content/     Typed single-source-of-truth data (personal, projects, experience, …)
-  components/
-    three/     IntelligenceMesh (WebGL) + CSS fallback + error boundary
-    ui/         Primitives: MagneticButton, SplitText, Reveal, Counter, Marquee,
-                Cursor, ScrollProgress, DeviceFrame, ProjectVisual
-    layout/     Navbar, Footer, LoadingScreen
-    sections/   Hero, TrustStrip, About, Expertise, Projects, Ctf, Experience,
-                TechConstellation, GitHub, Research, Contact
-  providers/   ThemeProvider (dark/light), SmoothScrollProvider (Lenis + GSAP)
-  hooks/       useMediaQuery, useMagnetic, useScrollSpy
-  lib/         cn (clsx + tailwind-merge), motion variants
-```
-
-### Swapping in real project screenshots
-
-Each project's visual is a coded, product-accurate mockup inside a device frame.
-To drop in a real screenshot with **no layout/animation changes**, pass a
-`screenshot` URL to `<ProjectVisual>` (see `components/ui/ProjectVisual.tsx`) — the
-image fills the exact same frame the mockup used.
-
-## Local Development
+## Run
 
 ```bash
 npm install
-npm run dev        # dev server on :5173
-npm run build      # typecheck + production bundle
-npm run preview    # preview the built output
-npm run typecheck  # tsc --noEmit
+npm run dev        # http://localhost:3000
+npm run build      # production build, every route prerendered
+npm run typecheck
 ```
 
-## Environment Variables
+## Where things live
 
-```bash
-VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id   # optional
-```
+- `content/site.ts`: every fact on the site (roles, recognition, capabilities, notes). Sources are in `docs/PORTFOLIO-REDESIGN-STATUS.md`.
+- `content/work.ts`: ventures and projects.
+- `content/flow.ts`: optional Google Flow video slots (see `docs/GOOGLE-FLOW-ASSET-BRIEF.md`).
+- `app/tokens.css`: colours, type, spacing and motion tokens. `app/globals.css`: all styles.
+- `app/**/opengraph-image.tsx`: per-page share images rendered at build time.
+- `docs/`: design research, design system, Flow brief and status, including content sources.
 
-Contact currently uses a `mailto:` CTA; the Formspree endpoint is reserved for a
-future inline form.
+## Editing content
 
-## Deployment (Vercel)
+Change a fact in `content/`, then rebuild. Never add a figure without a source.
 
-`vercel.json` sets the Vite framework, `npm run build`, and `dist` output.
-Deploys to **nayanvjha.dev**.
+## Deploy
 
-## Notes
-
-- Fully responsive; graceful fallbacks for mobile, low-end GPUs and
-  `prefers-reduced-motion` (WebGL → static aurora; motion respected via
-  `MotionConfig reducedMotion="user"`).
-- GitHub section fetches live repos/contributions client-side with a curated
-  fallback on rate-limit.
+Vercel, framework preset Next.js. Production domain: nayanvjha.dev.

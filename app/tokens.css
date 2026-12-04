@@ -1,0 +1,58 @@
+/* Design tokens. The only place a colour or font family is written. See docs/DESIGN-SYSTEM.md. */
+:root {
+  /* colour */
+  --color-paper: #f7f6f2;
+  --color-paper-2: #efeee8;
+  --color-paper-3: #e7e5dd;
+  --color-ink: #171917;
+  --color-graphite: #242724;
+  --color-muted: #5d5f59;
+  --color-faint: #898b85;
+  --color-rule: #d9d7cf;
+  --color-rule-dark: #3a3d39;
+  --color-on-ink: #f7f6f2;
+  --color-accent: #d4f04a;
+  --color-accent-ink: #171917;
+  --color-focus: #171917;
+  --color-focus-on-ink: #d4f04a;
+
+  /* type: the next/font variables are set on <html> in app/layout.tsx */
+  --font-display: var(--nf-serif), 'Iowan Old Style', Georgia, serif;
+  --font-body: var(--nf-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-hero: clamp(4rem, 2.2rem + 7.6vw, 9rem);
+  --text-1: clamp(2.5rem, 1.6rem + 3.6vw, 5rem);
+  --text-2: clamp(1.875rem, 1.45rem + 1.6vw, 3rem);
+  --text-3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
+  --text-md: 1.0625rem;
+  --text-sm: 0.875rem;
+
+  /* space, 4px base */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 144px;
+  --space-3xl: 96px;
+
+  /* layout */
+  --container: 1360px;
+  --gutter: 48px;
+  --gap-columns: 24px;
+  --measure: 64ch;
+  --nav-h: 64px;
+  --section-gap: var(--space-10);
+  --radius-0: 0;
+  --radius-1: 2px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-1: 160ms;
+  --dur-2: 320ms;
+  --dur-3: 600ms;
+}

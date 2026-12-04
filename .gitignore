@@ -29,3 +29,12 @@ dist-ssr
 .vscode/
 .idea/
 .DS_Store
+
+# Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.hallmark/
